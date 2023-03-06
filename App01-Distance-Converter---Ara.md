@@ -87,13 +87,23 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ### Valid BlackBox
 
+| Test No | Proposed Test | Data Entered  | Expected Result | Actual Result | Comment | 
+| :---:   | :---: | :---: | :---: | :---: | :---: |
+| 01      | Miles to Feet   | miles = 2.0 | 10560 | 10560 |
+| 02      | Feet to Miles   | feet = 10560 | 2.0 | 2.0|
+| 03      | Miles to Metres | metres = 2.0 | 3218.69 | 3218.69|
+| 04      | Metres to Miles | metres = 3218.69 | 2.0 | 2.0|
+| 05      | Metres to Feet  | metres = 2.0 | 6.56168 | 6.56168|
+
+
 ### Invalid BlackBox
+
+| Test No | Proposed Test | Data Entered  | Expected Result | Actual Result | Comment | 
+| :---:   | :---: | :---: | :---: | :---: | :---: |
+| 01      | Invalid distance   | miles = -1.0 | Error Message & repeat | Error Message & repeat |
+| 02      | Invalid Unit Choice | metres = 900 | Error Message & repeat | Error Message & repeat |
 
 # Evaluation
 
 > 1.    add functionality for error messages and return when entering characters into inappropriate spaces to prevent crashes
 > 2.    adapt it into a mobile app for visual improvements and ease of use for all users
-> 3.    Improvement, Extension or limitation
-> 4.    Improvement, Extension or limitation
-> 5.    Improvement, Extension or limitation
-> 6.    Improvement, Extension or limitation
