@@ -60,15 +60,21 @@ _The student should add a Class diagram of their completed App01 here_
 ### Screen Shot 1
 One Sample Conversion with valid data The student must replace this screen shot with a similar one containing their name.
 
+![Screenshot 2023-03-06 193934](https://user-images.githubusercontent.com/114756077/223244661-0ceff4e8-7583-432c-8cf3-dc59b6cfc187.png)
+![Screenshot 2023-03-06 195904](https://user-images.githubusercontent.com/114756077/223244739-605a3409-c5c8-4a61-a06c-6db293d9ad6a.png)
 
 ### Screen Shot 2
 Entering an invalid distance. This should show a user entering an invalid
 number (a negative number or a number containing letters or symbols) and the system
 display a sensible error message and prompts the user again.
 
+![Screenshot 2023-03-06 211811](https://user-images.githubusercontent.com/114756077/223244783-2dc225df-0eea-4a31-9b5a-a7b6cce2ccb7.png)
+
 ### Screen Shot 3
 Entering an invalid choice of distance unit. If choices of distance units are 1 to 3
 then entering 4 should lead to an error message and a repeated request for a choice.
+
+![Screenshot 2023-03-06 215838](https://user-images.githubusercontent.com/114756077/223244839-5b5a026f-f014-455f-8535-743669dff51b.png)
 
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
@@ -85,8 +91,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 # Evaluation
 
-> 1.    Improvement, Extension or limitation
-> 2.    Improvement, Extension or limitation
+> 1.    add functionality for error messages and return when entering characters into inappropriate spaces to prevent crashes
+> 2.    adapt it into a mobile app for visual improvements and ease of use for all users
 > 3.    Improvement, Extension or limitation
 > 4.    Improvement, Extension or limitation
 > 5.    Improvement, Extension or limitation
