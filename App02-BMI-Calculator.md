@@ -79,6 +79,8 @@ Please replace or remove these web example screen shots
 | 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
 | 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
 
+| Test No. | Proposed Test | Data entered | Expected Result | Actual Result | Comments |
+| :---:   | :---: | :---: | :---:   | :---: | :---: |
 | 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
 | 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
 | 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
