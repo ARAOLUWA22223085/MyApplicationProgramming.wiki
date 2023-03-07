@@ -6,36 +6,38 @@ Your BMI, or Body Mass Index, is a measure of your weight compared to your heigh
 
 For most adults, BMI gives a good estimate of your weight-related health risks. If your BMI is over 35, your weight is definitely putting your health at risk, regardless of the factors below. However, there are some situations where BMI may underestimate or overestimate these risks in the 25-35 BMI range. The main ones are:
 
-1.     Children
-2.     Pregnant women.
-3.     Muscle Builders
-4.     BAME: Black, Asian and other minority ethnic groups.
+1. Children
+2. Pregnant women.
+3. Muscle Builders
+4. BAME: Black, Asian and other minority ethnic groups.
 
 ## Basic Features (aprox. 45%)
 
-1.     Output a heading and a introduction explaining the application
-2.     Prompts the use to enter their weight and height.
-3.     Calculates and displays their BMI value.
-4.         BMI = (weight in kg) / (height in metres)2
-5.     Outputs the WHO (World Health Organisation) weight status as illustrated below
+1. Output a heading and a introduction explaining the application
+2. Prompts the use to enter their weight and height.
+3. Calculates and displays their BMI value.
+4. BMI = (weight in kg) / (height in metres)2
+5. Outputs the WHO (World Health Organisation) weight status as illustrated below
 
 ##Advanced Features (75%)
 
-1.     Allows users a choice of imperial units or metric units
-2.     Imperial Units: weight in stones and pounds, height in feet and inches
-3.     Metric Units: weight in Kilograms, height in metres
-4.     Calculates and displays their BMI value in imperial or metric.
-5.         BMI = (weight in kg) / (height in metres)2
-6.         BMI = (weight in pounds) x 703 / (height in inches)2
-7.     Add code to your project so that the use can choose between App01 and App02
-8.     Displays a message explaining to BAME groups their extra risks.
-9.     Outputs error message when an invalid number is entered
-10.    Outputs an error message when an invalid choice is entered
+1. Allows users a choice of imperial units or metric units
+2. Imperial Units: weight in stones and pounds, height in feet and inches
+3. Metric Units: weight in Kilograms, height in metres
+4. Calculates and displays their BMI value in imperial or metric.
+5. BMI = (weight in kg) / (height in metres)2
+6. BMI = (weight in pounds) x 703 / (height in inches)2
+7. Add code to your project so that the use can choose between App01 and App02
+8. Displays a message explaining to BAME groups their extra risks.
+9. Outputs error message when an invalid number is entered
+10. Outputs an error message when an invalid choice is entered
+
+![BMI Classification Imperial](https://user-images.githubusercontent.com/114756077/223282250-c4afd20c-1581-4baf-a94d-b2a463412ae8.png)
 
 ## Outstanding Features (85%)
 
-1.     A Mobile Phone App version of the calculator or
-2.     Adding adjustments for BAME, and Children
+1. A Mobile Phone App version of the calculator or
+2. Adding adjustments for BAME, and Children
 
 ##Design
 
@@ -51,10 +53,12 @@ The student should add a full class diagram here
 
 _The student should add one or more example screen shot(s) here which shows the application from start to finish_
 
-1.     Starting the Application
-2.     Inputting values
-3.     Outputting results
-4.     Displaying a message to BAME groups
+1. Starting the Application
+2. Inputting values
+3. Outputting results
+4. Displaying a message to BAME groups
+
+![Screenshot 2023-03-06 232325](https://user-images.githubusercontent.com/114756077/223282097-ce788060-c4c9-49b7-a338-40030e9e2d63.png)
 
 ### Web Screen Shots
 
@@ -62,7 +66,25 @@ Please replace or remove these web example screen shots
 
 ## BMI Chart Used
 
+![BMI_Chart](https://user-images.githubusercontent.com/114756077/223282063-ca7dd8d1-78fe-4c20-b4c2-87dd59ca75b7.jpg)
+
 ## Black Box OR Unit Tests
+
+| Test No. | Proposed Test | Data entered | Expected Result | Actual Result | Comments |
+| :---:   | :---: | :---: | :---:   | :---: | :---: |
+| 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
+| 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
+| 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
+| 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
+| 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
+| 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
+
+| 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
+| 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
+| 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
+| 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
+| 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
+| 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
 
 _The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests
 Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests. This must be shared if working as pair programmers_
@@ -71,11 +93,9 @@ Evaluation
 
 _The student should add five limitations or useful extensions that could be added to the application_
 
-1.     Improvement, Extension or limitation
-2.     Improvement, Extension or limitation
-3.     Improvement, Extension or limitation
-4.     Improvement, Extension or limitation
-5.     Improvement, Extension or limitation
+1. Adding a web page.
+2. Factoring in age, ethnicity and gender into the bmi calculations
+
 
 
 
