@@ -58,6 +58,10 @@ _The student should add one or more example screen shot(s) here which shows the 
 3. Outputting results
 4. Displaying a message to BAME groups
 
+![Overweight](https://user-images.githubusercontent.com/114756077/223716319-2673b7ee-876d-4300-85c6-dea281556cb5.png)
+
+![Healthy](https://user-images.githubusercontent.com/114756077/223716320-5a06e0c8-ccd8-48fb-93fd-5892f2651e70.png)
+
 ![Screenshot 2023-03-06 232325](https://user-images.githubusercontent.com/114756077/223282097-ce788060-c4c9-49b7-a338-40030e9e2d63.png)
 
 ### Web Screen Shots
@@ -73,22 +77,22 @@ Please replace or remove these web example screen shots
 Metric Units
 | Test No. | Proposed Test | Data entered | Expected Result | Actual Result | Comments |
 | :---:   | :---: | :---: | :---:   | :---: | :---: |
-| 01| Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02| Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 03| Healthy min     | height = 1.524, weight = 45.5 | BMI = 19 |  |  |
-| 04| Healthy max     | height = 1.524, weight = 56.8 | BMI = 24 |  |  |
-| 05| overweight min  | height = 1.524, weight = 59.1 | BMI = 25 |  |  |
-| 06| overweight max  | height = 1.524, weight = 68.2 | BMI = 29 |  |  |
+| 01| Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17  |  |
+| 02| Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 18  |  |
+| 03| Healthy min     | height = 1.524, weight = 45.5 | BMI = 19 | 19  |  |
+| 04| Healthy max     | height = 1.524, weight = 56.8 | BMI = 24 | 24  |  |
+| 05| overweight min  | height = 1.524, weight = 59.1 | BMI = 25 | 25  |  |
+| 06| overweight max  | height = 1.524, weight = 68.2 | BMI = 29 | 29  |  |
 
 Imperial Units
 | Test No. | Proposed Test | Data entered | Expected Result | Actual Result | Comments |
 | :---:   | :---: | :---: | :---:   | :---: | :---: |
-| 01| Underweight min | height = 5"4, weight = 100  | BMI = 17 |  |  |
-| 02| Underweight max | height = 5"4, weight = 105  | BMI = 18 |  |  |
-| 03| Healthy min     | height = 5"0, weight = 100  | BMI = 19 |  |  |
-| 04| Healthy max     | height = 5"0, weight = 125  | BMI = 24 |  |  |
-| 05| overweight min  | height = 5"0, weight = 130  | BMI = 25 |  |  |
-| 06| overweight max  | height = 5"0, weight = 150  | BMI = 29 |  |  |
+| 01| Underweight min | height = 5"4, weight = 100  | BMI = 17 | 17  |  |
+| 02| Underweight max | height = 5"4, weight = 105  | BMI = 18 | 18  |  |
+| 03| Healthy min     | height = 5"0, weight = 100  | BMI = 19 | 19  |  |
+| 04| Healthy max     | height = 5"0, weight = 125  | BMI = 24 | 24  |  |
+| 05| overweight min  | height = 5"0, weight = 130  | BMI = 25 | 25  |  |
+| 06| overweight max  | height = 5"0, weight = 150  | BMI = 29 | 29  |  |
 
 _The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests
 Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests. This must be shared if working as pair programmers_
