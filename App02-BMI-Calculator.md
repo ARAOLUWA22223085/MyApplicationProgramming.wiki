@@ -80,7 +80,7 @@ Metric Units
 | 05| overweight min  | height = 1.524, weight = 59.1 | BMI = 25 |  |  |
 | 06| overweight max  | height = 1.524, weight = 68.2 | BMI = 29 |  |  |
 
-Imperial
+Imperial Units
 | Test No. | Proposed Test | Data entered | Expected Result | Actual Result | Comments |
 | :---:   | :---: | :---: | :---:   | :---: | :---: |
 | 01| Underweight min | height = 5"4, weight = 100  | BMI = 17 |  |  |
