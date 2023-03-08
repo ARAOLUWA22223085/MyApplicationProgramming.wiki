@@ -64,6 +64,10 @@ _The student should add one or more example screen shot(s) here which shows the 
 
 ![Screenshot 2023-03-06 232325](https://user-images.githubusercontent.com/114756077/223282097-ce788060-c4c9-49b7-a338-40030e9e2d63.png)
 
+Erroneous inout responses
+
+![Invalid Weight and Height Test](https://user-images.githubusercontent.com/114756077/223720455-a52daacc-4e43-44fd-b4b2-0e6c7d813119.png)
+
 ### Web Screen Shots
 
 Please replace or remove these web example screen shots
