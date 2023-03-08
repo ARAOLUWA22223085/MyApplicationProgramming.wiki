@@ -70,23 +70,25 @@ Please replace or remove these web example screen shots
 
 ## Black Box OR Unit Tests
 
+Metric Units
 | Test No. | Proposed Test | Data entered | Expected Result | Actual Result | Comments |
 | :---:   | :---: | :---: | :---:   | :---: | :---: |
-| 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
-| 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
-| 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
-| 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
-| 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
-| 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
+| 01| Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 02| Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 03| Healthy min     | height = 1.524, weight = 45.5 | BMI = 19 |  |  |
+| 04| Healthy max     | height = 1.524, weight = 56.8 | BMI = 24 |  |  |
+| 05| overweight min  | height = 1.524, weight = 59.1 | BMI = 25 |  |  |
+| 06| overweight max  | height = 1.524, weight = 68.2 | BMI = 29 |  |  |
 
+Imperial
 | Test No. | Proposed Test | Data entered | Expected Result | Actual Result | Comments |
 | :---:   | :---: | :---: | :---:   | :---: | :---: |
-| 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
-| 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
-| 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
-| 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
-| 01| Underweight min | height = 1.574, weight = 45.5 | BMI = 17 |  |  |
-| 02| Underweight max | height = 1.930, weight = 47.1 | BMI = 18 |  |  |
+| 01| Underweight min | height = 5"4, weight = 100  | BMI = 17 |  |  |
+| 02| Underweight max | height = 5"4, weight = 105  | BMI = 18 |  |  |
+| 03| Healthy min     | height = 5"0, weight = 100  | BMI = 19 |  |  |
+| 04| Healthy max     | height = 5"0, weight = 125  | BMI = 24 |  |  |
+| 05| overweight min  | height = 5"0, weight = 130  | BMI = 25 |  |  |
+| 06| overweight max  | height = 5"0, weight = 150  | BMI = 29 |  |  |
 
 _The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests
 Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests. This must be shared if working as pair programmers_
