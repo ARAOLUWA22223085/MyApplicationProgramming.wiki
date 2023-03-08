@@ -39,7 +39,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 1. A Mobile Phone App version of the calculator or
 2. Adding adjustments for BAME, and Children
 
-##Design
+## Design
 
 ### UML Activity Diagram
 The student should add an activity diagram here summarising the program activities
@@ -47,9 +47,9 @@ The student should add an activity diagram here summarising the program activiti
 ### UML Class Diagram (10 Marks)
 The student should add a full class diagram here
 
-##Testing
+## Testing
 
-###Console Screen Shots
+### Console Screen Shots
 
 _The student should add one or more example screen shot(s) here which shows the application from start to finish_
 
